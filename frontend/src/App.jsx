@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import TaskList from './components/TaskList';
 
 const API_URL = 'http://localhost:8080/tasks';
 
@@ -14,7 +15,7 @@ function App() {
   return (
     <div>
       <h1>Task Manager</h1>
-      <p>Number of tasks: {tasks.length}</p>
+      <TaskList tasks={tasks} />
     </div>
   );
 }
