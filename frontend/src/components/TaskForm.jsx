@@ -12,18 +12,20 @@ function TaskForm({ onAddTask }) {
     }
 
     return (
-        <form onSubmit={handleSubmit}>
+            <form className="task-form" onSubmit={handleSubmit}>
             <input
                 type="text"
                 placeholder="Title"
                 value={title}
                 onChange={(event) => setTitle(event.target.value)}
                 required
+                maxLength={100}
             />
             <textarea
                 placeholder="Description"
                 value={description}
                 onChange={(event) => setDescription(event.target.value)}
+                maxLength={255}
             />
             <button type="submit">Add Task</button>
         </form>

@@ -14,7 +14,7 @@ function App() {
   }, []);
 
   return (
-    <div>
+    <div className="app">
       <h1>Task Manager</h1>
       <TaskForm onAddTask={addTask} />
       <TaskList tasks={tasks} />
