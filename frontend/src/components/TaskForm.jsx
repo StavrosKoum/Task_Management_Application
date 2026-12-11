@@ -12,7 +12,7 @@ function TaskForm({ onAddTask }) {
     }
 
     return (
-            <form className="task-form" onSubmit={handleSubmit}>
+        <form className="task-form" onSubmit={handleSubmit}>
             <input
                 type="text"
                 placeholder="Title"

@@ -13,14 +13,6 @@ function App() {
       .then((data) => setTasks(data));
   }, []);
 
-  return (
-    <div className="app">
-      <h1>Task Manager</h1>
-      <TaskForm onAddTask={addTask} />
-      <TaskList tasks={tasks} />
-    </div>
-  );
-
   function addTask(newTask) {
     fetch(API_URL, {
       method: 'POST',
@@ -30,6 +22,16 @@ function App() {
       .then((response) => response.json())
       .then((savedTask) => setTasks([...tasks, savedTask]));
   }
+
+  return (
+    <div className="app">
+      <h1>Task Manager</h1>
+      <TaskForm onAddTask={addTask} />
+      <TaskList tasks={tasks} />
+    </div>
+  );
+
+
 }
 
 
