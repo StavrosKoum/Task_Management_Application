@@ -20,7 +20,6 @@ function App() {
       <TaskList tasks={tasks} />
     </div>
   );
-}
 
   function addTask(newTask) {
     fetch(API_URL, {
@@ -31,5 +30,8 @@ function App() {
       .then((response) => response.json())
       .then((savedTask) => setTasks([...tasks, savedTask]));
   }
+}
+
+
 
 export default App;

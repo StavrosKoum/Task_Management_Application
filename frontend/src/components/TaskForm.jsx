@@ -1,11 +1,18 @@
 import { useState } from 'react';
 
-function TaskForm() {
+function TaskForm({ onAddTask }) {
     const [title, setTitle] = useState('');
     const [description, setDescription] = useState('');
 
+    function handleSubmit(event) {
+        event.preventDefault();
+        onAddTask({ title, description });
+        setTitle('');
+        setDescription('');
+    }
+
     return (
-        <form>
+        <form onSubmit={handleSubmit}>
             <input
                 type="text"
                 placeholder="Title"
